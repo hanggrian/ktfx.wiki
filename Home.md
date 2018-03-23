@@ -1,6 +1,6 @@
 _This wiki is a work in progress, and parts of it may still be under construction._
 
-Kotlin extensions for JavaFX app development and more. Written in spirit of [android-ktx] and [anko].
+[Kotlin] extensions for JavaFX app development and more. Written in spirit of [android-ktx] and [anko].
 
 Consists of several parts:
  * *KtFX Commons*: full of helpers for common JavaFX application logic.
@@ -11,11 +11,12 @@ Consists of several parts:
 
 Download
 --------
-All artifacts are hosted on [jcenter]. To download all of them, use KtFX main library:
+All artifacts are hosted on [jcenter].
+To download all of them, use KtFX main library (see `version` in [releases]):
 
 ```gradle
 dependencies {
-    compile 'com.hendraanggrian.ktfx:ktfx:0.2'
+    compile 'com.hendraanggrian.ktfx:ktfx:$version'
 }
 ```
 
@@ -23,11 +24,11 @@ Or download separate library if only specific feature is desired:
 
 ```gradle
 dependencies {
-    compile 'com.hendraanggrian.ktfx:ktfx-commons:0.2'
-    compile 'com.hendraanggrian.ktfx:ktfx-layouts:0.2'
-    compile 'com.hendraanggrian.ktfx:ktfx-listeners:0.2'
-    compile 'com.hendraanggrian.ktfx:ktfx-coroutines:0.2'
-    compile 'com.hendraanggrian.ktfx:ktfx-styles:0.2'
+    compile 'com.hendraanggrian.ktfx:ktfx-commons:$version'
+    compile 'com.hendraanggrian.ktfx:ktfx-layouts:$version'
+    compile 'com.hendraanggrian.ktfx:ktfx-listeners:$version'
+    compile 'com.hendraanggrian.ktfx:ktfx-coroutines:$version'
+    compile 'com.hendraanggrian.ktfx:ktfx-styles:$version'
 }
 ```
 
@@ -47,5 +48,9 @@ License
     See the License for the specific language governing permissions and
     limitations under the License.
 
+[Kotlin]: https://kotlinlang.org/
 [android-ktx]: https://github.com/android/android-ktx
 [anko]: https://github.com/Kotlin/anko
+[kotlinx.coroutines]: https://github.com/Kotlin/kotlinx.coroutines
+[releases]: https://github.com/hendraanggrian/ktfx/releases
+[jcenter]: https://bintray.com/hendraanggrian/ktfx
