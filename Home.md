@@ -3,7 +3,7 @@ _This wiki is a work in progress, and parts of it may still be under constructio
 [Kotlin] extensions for JavaFX app development and more. Written in spirit of [android-ktx] and [anko].
 
 Consists of several parts:
- * *KtFX Commons*: full of helpers for common JavaFX application logic.
+ * *KtFX Core*: full of helpers for common JavaFX application logic.
  * *KtFX Layouts*: dynamic JavaFX layout with Kotlin DSL.
  * *KtFX Listeners*: write common JavaFX listeners with Kotlin DSL.
  * *KtFX Coroutines*: utilities based on the experimental [kotlinx.coroutines] library.
@@ -12,11 +12,11 @@ Consists of several parts:
 Download
 --------
 All artifacts are hosted on [jcenter].
-To download all of them, use KtFX main library (see `version` in [releases]):
+To download all of them, use javafxx main library (see `version` in [releases]):
 
 ```gradle
 dependencies {
-    compile 'com.hendraanggrian.ktfx:ktfx:$version'
+    compile 'com.hendraanggrian.javafxx:javafxx:$version'
 }
 ```
 
@@ -24,11 +24,11 @@ Or download separate library if only specific feature is desired:
 
 ```gradle
 dependencies {
-    compile 'com.hendraanggrian.ktfx:ktfx-commons:$version'
-    compile 'com.hendraanggrian.ktfx:ktfx-layouts:$version'
-    compile 'com.hendraanggrian.ktfx:ktfx-listeners:$version'
-    compile 'com.hendraanggrian.ktfx:ktfx-coroutines:$version'
-    compile 'com.hendraanggrian.ktfx:ktfx-styles:$version'
+    compile 'com.hendraanggrian.javafxx:core-ktx:$version'
+    compile 'com.hendraanggrian.javafxx:layouts-ktx:$version'
+    compile 'com.hendraanggrian.javafxx:listeners-ktx:$version'
+    compile 'com.hendraanggrian.javafxx:coroutines-ktx:$version'
+    compile 'com.hendraanggrian.javafxx:styles-ktx:$version'
 }
 ```
 
