@@ -1,4 +1,4 @@
-`KtFX Layouts` supports writing dynamic JavaFX layouts with Kotlin DSL.
+`ktfx-layouts` supports writing dynamic JavaFX layouts with Kotlin DSL.
 Due to its complexity, there are instances of class (`LayoutManager`) in this
 artifact.
 

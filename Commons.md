@@ -1,4 +1,4 @@
-The goal of `KtFX Commons` is to make JavaFX development with Kotlin more
+The goal of `ktfx-commons` is to make JavaFX development with Kotlin more
 concise, pleasant, and idiomatic.
 It is an explicit goal of this artifact to not add any new features to the
 existing JavaFX APIs.
