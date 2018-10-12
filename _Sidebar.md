@@ -19,8 +19,11 @@
     * [[List bindings|CommonsCollections#list-bindings]]
   * [[Concurrent|CommonsConcurrent]]
     * [[Task and service|CommonsConcurrent#task-and-service]]
-  * [[Embed|CommonsEmbed]]
+  * Embed
+    * [[Swing utilities|CommonsEmbed#swing-utilities]]
   * [[Geometry|CommonsGeometry]]
+    * [[Positioning|CommonsGeometry#positioning]]
+    * [[Others|CommonsGeometry#others]]
   * [[Scene|CommonsScene]]
   * [[Stage|CommonsStage]]
   * [[Util|CommonsUtil]]

@@ -7,7 +7,7 @@ Create JavaFX service using Kotlin DSL.
 ```kotlin
 val service = buildService {
     call {
-        val resultCode = doSomething()
+        val resultCode = doSomethingInBackground()
         resultCode
     }
     setOnSucceeded {
