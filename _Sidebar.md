@@ -1,8 +1,6 @@
 * [[Introduction|Home]]
 * [[Core|Core]]
-  * [[Padding|Core#padding]]
-  * [[Fonts|Core#fonts]]
-  * [[Layout manager#layout-manager]]
+  * [[Layout manager|Core#layout-manager]]
 * [[Commons|Commons]]
   * [[Animation|CommonsAnimation]]
   * Application
