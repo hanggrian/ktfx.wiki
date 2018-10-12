@@ -1,5 +1,4 @@
-Compose JavaFX native animations extension functions.
-Available transitions are:
+Compose JavaFX native animations extension functions. Available transitions are:
  * Fade
  * Fill
  * Parallel
