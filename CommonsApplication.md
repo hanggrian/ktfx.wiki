@@ -36,3 +36,11 @@ later {
     isFxThread() // is always true
 }
 ```
+
+Checking a feature is available directly from `ConditionalFeature`.
+
+```kotlin
+if (ConditionalFeature.INPUT_TOUCH.isSupported()) {
+    doSomething()
+}
+```
