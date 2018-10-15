@@ -20,7 +20,6 @@ val errorAlertWithButtons = errorAlert("Some scary message", ButtonType.HELP)
 
 #### Dialogs
 
-
 Cell factories
 --------------
 
