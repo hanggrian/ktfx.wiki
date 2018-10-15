@@ -31,6 +31,12 @@
     * [[Cell factories|CommonsScene#cell-factories]]
     * [[Input|CommonsScene#input]]
     * [[Layout|CommonsScene#layout]]
+  * Stage
+    * [[Choosing files and directories|CommonsStage#choosing-files-and-directories]]
+    * [[Stage extensions|CommonsStage#stage-extensions]]
+  * Util
+    * [[Duration operators|CommonsUtil#duration-operators]]
+    * [[Pair conversion|CommonsUtil#pair-conversion]]
 * [[Layouts|Layouts]]
 * [[Listeners|Listeners]]
 * [[Coroutines|Coroutines]]
