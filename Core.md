@@ -1,8 +1,10 @@
-Core artifact is the base dependency of any other artifact. It contains internal components used across ktfx libraries, while some are extendable.
+Core artifact is the base dependency of any other artifact.
+It contains internal components used across ktfx libraries, while some are extendable.
 
 Managers for layout DSL
 -----------------------
-A layout manager manages its children to be added with Kotlin DSL, they include `NodeManager`, `TitledPaneManager`, `MenuManager`, `MenuItemManager`, and `TabManager`.
+A layout manager manages its children to be added with Kotlin DSL,
+they include `NodeManager`, `TitledPaneManager`, `MenuManager`, `MenuItemManager`, and `TabManager`.
 
 ```kotlin
 class MyPane : MyOtherPane, NodeManager {

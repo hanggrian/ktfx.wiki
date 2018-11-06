@@ -1,5 +1,5 @@
-Similar to `ktfx-commons`, `ktfx-coroutines` contains only extension functions
-for invoking JavaFX handlers. This includes `EventHandler` and `Callback` that
+Similar to `ktfx-commons`, `ktfx-coroutines` contains only extension functions for invoking JavaFX handlers.
+This includes `EventHandler` and `Callback` that
 returns null.
 
 General rules:

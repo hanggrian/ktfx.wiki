@@ -1,6 +1,7 @@
 Binding
 -------
-JavaFX bindings are a powerful feature that suffers from code efficiency in Java. This section explains how it can be simplified using Kotlin extensions.
+JavaFX bindings are a powerful feature that suffers from code efficiency in Java.
+This section explains how it can be simplified using Kotlin extensions.
 
 #### Custom bindings
 Create bindings from custom dependencies and logic.
@@ -26,7 +27,8 @@ class Person(name: String, age: Int)
 ```
 
 #### Number binding operators
-Number bindings can be chained with other values using operators. Available operators are: `+`, `-`, `*`, and `/`.
+Number bindings can be chained with other values using operators.
+Available operators are: `+`, `-`, `*`, and `/`.
 
 ```kotlin
 val remainingBinding = totalBinding - debtProperty
@@ -79,14 +81,16 @@ var name: String by nameProperty
 ```
 
 #### Observable number operators
-Much like number operators in binding section, there are operators to compose properties.
+Much like number operators in binding section,
+there are operators to compose properties.
 
 ```kotlin
 val totalProperty = qtyProperty * priceProperty
 ```
 
 #### Observable infix functions
-In addition to number operators, infix functions are available for boolean properties and general comparison.
+In addition to number operators,
+infix functions are available for boolean properties and general comparison.
 
 ```kotlin
 val reverseProperty = !radioButton.checkedProperty() // natively supported by Kotlin

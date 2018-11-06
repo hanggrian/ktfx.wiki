@@ -2,7 +2,8 @@ Mostly Kotlin operators and components de-structuring since `javafx.geometry` is
 
 Positioning
 -----------
-Combine vertical and horizontal positions, de-structure them, and check matching positions.
+Combine vertical and horizontal positions,
+de-structure them, and check matching positions.
 
 ```kotlin
 val pos = VPos.TOP + HPos.RIGHT

@@ -40,7 +40,6 @@
 * [[Layouts|Layouts]]
 * [[Listeners|Listeners]]
 * [[Coroutines|Coroutines]]
-* [[Styles|Styles]]
 * [[Third-party|Thirdparty]]
 * [[Development styles|Development]]
   * [[Ruleset|Development#ruleset]]
