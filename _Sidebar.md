@@ -1,6 +1,4 @@
 * [[Introduction|Home]]
-* [[Core|Core]]
-  * [[Layout manager|Core#layout-manager]]
 * [[Commons|Commons]]
   * [[Animation|CommonsAnimation]]
   * Application
@@ -38,6 +36,9 @@
     * [[Duration operators|CommonsUtil#duration-operators]]
     * [[Pair conversion|CommonsUtil#pair-conversion]]
 * [[Layouts|Layouts]]
+  * [[Understanding invokable|Layouts#understanding-invokable]]
+  * Components
+    * [[Basic|LayoutsComponents#basic]]
 * [[Listeners|Listeners]]
 * [[Coroutines|Coroutines]]
 * [[Third-party|Thirdparty]]

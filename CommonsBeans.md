@@ -39,8 +39,8 @@ val singleDependencyremainingBinding = totalBinding - debtProperty // the other 
 If-else like logic while creating bindings.
 
 ```kotlin
-val imageBinding = `when`(checkBox.selectedProperty())
-    `then` selectedImage
+val imageBinding = When(checkBox.selectedProperty())
+    then selectedImage
     otherwise unselectedImage
 ```
 
