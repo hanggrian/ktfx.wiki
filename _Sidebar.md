@@ -1,40 +1,31 @@
 * [[Introduction|Home]]
 * [[Commons|Commons]]
-  * [[Animation|CommonsAnimation]]
-  * Application
-    * [[Launching app|CommonsApplication#launching-app]]
-    * [[Threads and features|CommonsApplication#threads-and-features]]
-  * Beans
-    * [[Binding|CommonsBeans#binding]]
-      * [[Custom bindings|CommonsBeans#custom-bindings]]
-      * [[Number binding operators|CommonsBeans#number-binding-operators]]
-      * [[Conditional bindings|CommonsBeans#conditional-bindings]]
-    * [[Property|CommonsBeans#property]]
-    * [[Value|CommonsBeans#value]]
-      * [[Observable delegation|CommonsBeans#observable-delegation]]
-      * [[Observable number operators|CommonsBeans#observable-number-operators]]
-      * [[Observable infix functions|CommonsBeans#observable-infix-functions]]
+  * [[Properties|Commons#properties]]
+  * [[Obsevable values|Commons#observable-values]]
+  * [[Duration operators|Commons#duration-operators]]
+  * [[Pair conversion|Commons#pair-conversion]]
+  * [[Bindings|CommonsBindings]]
+    * [[Custom bindings|CommonsBindings#custom-bindings]]
+    * [[Number binding operators|CommonsBindings#number-binding-operators]]
+    * [[Conditional bindings|CommonsBindings#conditional-bindings]]
+  * Cells
   * [[Collections|CommonsCollections]]
     * [[Creating observable collections|CommonsCollections#creating-observable-collections]]
     * [[List bindings|CommonsCollections#list-bindings]]
-  * [[Concurrent|CommonsConcurrent]]
-    * [[Task and service|CommonsConcurrent#task-and-service]]
-  * Embed
-    * [[Swing utilities|CommonsEmbed#swing-utilities]]
-  * [[Geometry|CommonsGeometry]]
-    * [[Positioning|CommonsGeometry#positioning]]
-    * [[Others|CommonsGeometry#others]]
-  * Scene
-    * [[Dialogs|CommonsScene#dialogs]]
-    * [[Cell factories|CommonsScene#cell-factories]]
-    * [[Input|CommonsScene#input]]
-    * [[Layout|CommonsScene#layout]]
-  * Stage
-    * [[Choosing files and directories|CommonsStage#choosing-files-and-directories]]
-    * [[Stage extensions|CommonsStage#stage-extensions]]
-  * Util
-    * [[Duration operators|CommonsUtil#duration-operators]]
-    * [[Pair conversion|CommonsUtil#pair-conversion]]
+  * Controls
+    * [Animation#CommonsControls#animation]
+  * Dialogs
+    * [[Alert|CommonsDialogs#alert]]
+  * Geometries
+    * [[Positioning|CommonsGeometries#positioning]]
+    * [[Others|CommonsGeometries#others]]
+  * Inputs
+  * Text
+  * Swing utilities
+    * [[Swing images|CommonsSwing#swing-images]]
+  * Windows
+    * [[Choosing files and directories|CommonsWindows#choosing-files-and-directories]]
+    * [[Stage extensions|CommonsWindows#stage-extensions]]
 * [[Layouts|Layouts]]
   * [[Understanding invokable|Layouts#understanding-invokable]]
   * Components

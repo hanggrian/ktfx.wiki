@@ -1,3 +1,5 @@
+Animation
+---------
 Compose JavaFX native animations extension functions. Available transitions are:
  * Fade
  * Fill
@@ -13,5 +15,3 @@ Compose JavaFX native animations extension functions. Available transitions are:
 val fade = node.fadeTransition()
 val fill = shape.fillTransition()
 ```
-
-It is currently the least developed package of `ktfx-commons`.

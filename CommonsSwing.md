@@ -1,5 +1,5 @@
-Swing utilities
----------------
+Swing image
+-----------
 Convert Swing image model to JavaFX's and vice-versa.
 
 ```kotlin
