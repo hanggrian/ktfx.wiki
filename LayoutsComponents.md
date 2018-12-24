@@ -1,4 +1,0 @@
-Layouts components
-------------------
-
-#### Basic

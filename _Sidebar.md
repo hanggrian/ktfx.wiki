@@ -17,7 +17,7 @@
     * [[Creating observable collections|CommonsCollections#creating-observable-collections]]
     * [[List bindings|CommonsCollections#list-bindings]]
   * Controls
-    * [[Animation#CommonsControls#animation]]
+    * [[Animation#CommonsControls-animation]]
   * Dialogs
     * [[Alert|CommonsDialogs#alert]]
   * Geometries
@@ -34,12 +34,15 @@
     * [[Choosing files and directories|CommonsWindows#choosing-files-and-directories]]
     * [[Stage extensions|CommonsWindows#stage-extensions]]
 * [[Layouts|Layouts]]
-  * [[Understanding invokable|Layouts#understanding-invokable]]
-  * Components
-    * [[Basic|LayoutsComponents#basic]]
+  * [[Getting started|LayoutsGettingStarted]]
 * [[Listeners|Listeners]]
+  * [[Getting started|ListenersGettingStarted]]
 * [[Coroutines|Coroutines]]
-* [[Third-party|Thirdparty]]
-* [[Development styles|Development]]
+  * [[Getting started|CoroutinesGettingStarted]]
+* Third-party
+  * [[ControlsFX|ThirdpartyControlsfx]]
+  * [[JFoenix|ThirdpartyJfoenix]]
+  * [[TestFX|ThirdpartyTestfx]]
+* Development
   * [[Ruleset|Development#ruleset]]
   * [[Testing|Development#testing]]
