@@ -21,8 +21,8 @@
   * Dialogs
     * [[Alert|CommonsDialogs#alert]]
   * Geometries
-    * [[Positioning|CommonsGeometries#positioning]]
-    * [[Others|CommonsGeometries#others]]
+    * [[Points|CommonsGeometries#points]]
+    * [[Positions|CommonsGeometries#positions]]
   * Inputs
     * [[Keyboard codes|CommonsInputs#keyboard-codes]]
     * [[Mouse clicks|CommonsInputs#mouse-clicks]]

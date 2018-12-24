@@ -3,6 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="a27bb794-57b1-47d2-89bb-b5c380eca61b" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/Commons.md" beforeDir="false" afterPath="$PROJECT_DIR$/Commons.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CommonsGeometries.md" beforeDir="false" afterPath="$PROJECT_DIR$/CommonsGeometries.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -14,11 +15,11 @@
   <component name="FileEditorManager">
     <leaf>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+        <entry file="file://$PROJECT_DIR$/CommonsGeometries.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-            <state split_layout="FIRST">
-              <first_editor relative-caret-position="247">
-                <caret line="19" column="45" lean-forward="true" selection-start-line="19" selection-start-column="45" selection-end-line="19" selection-end-column="45" />
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="234">
+                <caret line="18" lean-forward="true" selection-start-line="18" selection-end-line="18" />
               </first_editor>
               <second_editor />
             </state>
@@ -26,14 +27,11 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/Commons.md">
+        <entry file="file://$PROJECT_DIR$/_Sidebar.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="FIRST">
-              <first_editor relative-caret-position="182">
-                <caret line="74" column="3" selection-start-line="74" selection-start-column="3" selection-end-line="74" selection-end-column="3" />
-                <folding>
-                  <element signature="e#0#65#0" expanded="true" />
-                </folding>
+              <first_editor relative-caret-position="312">
+                <caret line="24" column="47" lean-forward="true" selection-start-line="24" selection-start-column="47" selection-end-line="24" selection-end-column="47" />
               </first_editor>
               <second_editor />
             </state>
@@ -51,8 +49,9 @@
         <option value="$PROJECT_DIR$/ThirdpartyControlsfx.md" />
         <option value="$PROJECT_DIR$/ThirdpartyJfoenix.md" />
         <option value="$PROJECT_DIR$/ThirdpartyTestfx.md" />
-        <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/Commons.md" />
+        <option value="$PROJECT_DIR$/CommonsGeometries.md" />
+        <option value="$PROJECT_DIR$/_Sidebar.md" />
       </list>
     </option>
   </component>
@@ -243,24 +242,34 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+    <entry file="file://$PROJECT_DIR$/Commons.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="FIRST">
-          <first_editor relative-caret-position="247">
-            <caret line="19" column="45" lean-forward="true" selection-start-line="19" selection-start-column="45" selection-end-line="19" selection-end-column="45" />
+          <first_editor relative-caret-position="1287">
+            <caret line="99" column="34" lean-forward="true" selection-start-line="99" selection-start-column="34" selection-end-line="99" selection-end-column="34" />
+            <folding>
+              <element signature="e#0#65#0" expanded="true" />
+            </folding>
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Commons.md">
+    <entry file="file://$PROJECT_DIR$/CommonsGeometries.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="234">
+            <caret line="18" lean-forward="true" selection-start-line="18" selection-end-line="18" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="FIRST">
-          <first_editor relative-caret-position="182">
-            <caret line="74" column="3" selection-start-line="74" selection-start-column="3" selection-end-line="74" selection-end-column="3" />
-            <folding>
-              <element signature="e#0#65#0" expanded="true" />
-            </folding>
+          <first_editor relative-caret-position="312">
+            <caret line="24" column="47" lean-forward="true" selection-start-line="24" selection-start-column="47" selection-end-line="24" selection-end-column="47" />
           </first_editor>
           <second_editor />
         </state>
