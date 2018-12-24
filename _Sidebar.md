@@ -17,7 +17,7 @@
     * [[Creating observable collections|CommonsCollections#creating-observable-collections]]
     * [[List bindings|CommonsCollections#list-bindings]]
   * Controls
-    * [[Animation#CommonsControls-animation]]
+    * [[Animation|CommonsControls#animation]]
   * Dialogs
     * [[Alert|CommonsDialogs#alert]]
   * Geometries

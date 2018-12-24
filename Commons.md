@@ -12,8 +12,8 @@ Properties
 Wraps primitive value or object into property.
 
 ```kotlin
-val readOnlyNameProperty = name.toProperty()
-val nameProperty = name.toMutableProperty()
+val readOnlyNameProperty = readOnlyStringPropertyOf(name)
+val nameProperty = stringPropertyOf(name)
 ```
 
 Property has nullable value, check its nullability and clear.
@@ -36,10 +36,10 @@ Unfortunately, this could only be done by manually importing `getValue` and `set
 import ktfx.beans.value.getValue
 import ktfx.beans.value.setValue
 
-val readOnlyNameProperty = "Awesome Dude".toProperty()
+val readOnlyNameProperty = readOnlyStringPropertyOf("Awesome Dude")
 val readOnlyName: String by readOnlyNameProperty
 
-val nameProperty = "Regular Dude".toMutableProperty()
+val nameProperty = stringPropertyOf("Regular Dude")
 var name: String by nameProperty
 ```
 
@@ -71,20 +71,6 @@ class App : Application {
     companion object {
          @JvmStatic fun main(vararg args: String) = launch<App>(*args)
     }
-}
-```
-
-You can also provide second type as app preloader.
-
-```kotlin
-class App : Application {
-    companion object {
-        @JvmStatic fun main(vararg args: String) = launch<App, Loader>(*args)
-    }
-}
-
-class Loader : Preloader {
-    ...
 }
 ```
 

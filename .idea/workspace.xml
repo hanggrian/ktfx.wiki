@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="a27bb794-57b1-47d2-89bb-b5c380eca61b" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/Layouts.md" beforeDir="false" afterPath="$PROJECT_DIR$/Layouts.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LayoutsComponents.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Thirdparty.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Commons.md" beforeDir="false" afterPath="$PROJECT_DIR$/Commons.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -15,12 +13,27 @@
   </component>
   <component name="FileEditorManager">
     <leaf>
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/_Sidebar.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="FIRST">
-              <first_editor relative-caret-position="520">
-                <caret line="40" column="13" lean-forward="true" selection-start-line="40" selection-start-column="13" selection-end-line="40" selection-end-column="13" />
+              <first_editor relative-caret-position="247">
+                <caret line="19" column="45" lean-forward="true" selection-start-line="19" selection-start-column="45" selection-end-line="19" selection-end-column="45" />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/Commons.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="FIRST">
+              <first_editor relative-caret-position="182">
+                <caret line="74" column="3" selection-start-line="74" selection-start-column="3" selection-end-line="74" selection-end-column="3" />
+                <folding>
+                  <element signature="e#0#65#0" expanded="true" />
+                </folding>
               </first_editor>
               <second_editor />
             </state>
@@ -39,6 +52,7 @@
         <option value="$PROJECT_DIR$/ThirdpartyJfoenix.md" />
         <option value="$PROJECT_DIR$/ThirdpartyTestfx.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
+        <option value="$PROJECT_DIR$/Commons.md" />
       </list>
     </option>
   </component>
@@ -232,8 +246,21 @@
     <entry file="file://$PROJECT_DIR$/_Sidebar.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="FIRST">
-          <first_editor relative-caret-position="520">
-            <caret line="40" column="13" lean-forward="true" selection-start-line="40" selection-start-column="13" selection-end-line="40" selection-end-column="13" />
+          <first_editor relative-caret-position="247">
+            <caret line="19" column="45" lean-forward="true" selection-start-line="19" selection-start-column="45" selection-end-line="19" selection-end-column="45" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Commons.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="182">
+            <caret line="74" column="3" selection-start-line="74" selection-start-column="3" selection-end-line="74" selection-end-column="3" />
+            <folding>
+              <element signature="e#0#65#0" expanded="true" />
+            </folding>
           </first_editor>
           <second_editor />
         </state>
