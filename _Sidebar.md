@@ -1,15 +1,15 @@
 * [[Introduction|Home]]
 * [[Commons|Commons]]
   * [[Properties|Commons#properties]]
-  * [[Obsevable values|Commons#observable-values]]
+  * [[Observable values|Commons#observable-values]]
   * [[Duration operators|Commons#duration-operators]]
   * [[Pair conversion|Commons#pair-conversion]]
-  * [[Bindings|CommonsBindings]]
+  * Bindings
     * [[Custom bindings|CommonsBindings#custom-bindings]]
     * [[Number binding operators|CommonsBindings#number-binding-operators]]
     * [[Conditional bindings|CommonsBindings#conditional-bindings]]
   * Cells
-  * [[Collections|CommonsCollections]]
+  * Collections
     * [[Creating observable collections|CommonsCollections#creating-observable-collections]]
     * [[List bindings|CommonsCollections#list-bindings]]
   * Controls
@@ -22,7 +22,7 @@
   * Inputs
   * Text
   * Swing utilities
-    * [[Swing images|CommonsSwing#swing-images]]
+    * [[Swing images|CommonsSwing#swing-image]]
   * Windows
     * [[Choosing files and directories|CommonsWindows#choosing-files-and-directories]]
     * [[Stage extensions|CommonsWindows#stage-extensions]]

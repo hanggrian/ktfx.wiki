@@ -3,15 +3,11 @@ Choosing files and directories
 Pick files and directories like dialogs.
 
 ```kotlin
-fileChooser("Any file")
-    .showOpenDialog(owner)
+val file = window.chooseFile("Any file")
+val files = window.chooseFiles(ExtensionFilter("Portable File Document", "*.pdf"))
+val saveFile = window.chooseSaveFile("File to save")
 
-fileChooser("Some pdfs", ExtensionFilter("Portable File Document", "*.pdf"))
-    .showOpenMultipleDialog()
-
-directoryChooser("Customized folder chooser") {
-    otherProperty.bind(titleProperty())
-}.showDialog(owner)
+val directory = window.chooseDirectory("Choose folder")
 ```
 
 Stage extensions
