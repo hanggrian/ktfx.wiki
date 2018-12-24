@@ -9,18 +9,25 @@
     * [[Number binding operators|CommonsBindings#number-binding-operators]]
     * [[Conditional bindings|CommonsBindings#conditional-bindings]]
   * Cells
+    * [[List cells|CommonsCells#list-cells]]
+    * [[Table cells|CommonsCells#table-cells]]
+    * [[Tree table cells|CommonsCells#tree-table-cells]]
+    * [[Tree cells|CommonsCells#tree-cells]]
   * Collections
     * [[Creating observable collections|CommonsCollections#creating-observable-collections]]
     * [[List bindings|CommonsCollections#list-bindings]]
   * Controls
-    * [Animation#CommonsControls#animation]
+    * [[Animation#CommonsControls#animation]]
   * Dialogs
     * [[Alert|CommonsDialogs#alert]]
   * Geometries
     * [[Positioning|CommonsGeometries#positioning]]
     * [[Others|CommonsGeometries#others]]
   * Inputs
+    * [[Keyboard codes|CommonsInputs#keyboard-codes]]
+    * [[Mouse clicks|CommonsInputs#mouse-clicks]]
   * Text
+    * [[Font|CommonsText#font]]
   * Swing utilities
     * [[Swing images|CommonsSwing#swing-image]]
   * Windows
