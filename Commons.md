@@ -1,7 +1,4 @@
-The goal of `ktfx-commons` is to make JavaFX development with Kotlin more
-concise, pleasant, and idiomatic.
-It is an explicit goal of this artifact to not add any new features to the
-existing JavaFX APIs.
+The goal of `ktfx-commons` is to make JavaFX development with Kotlin more concise, pleasant, and idiomatic. It is an explicit goal of this artifact to not add any new features to the existing JavaFX APIs.
 
 General rules:
  * No instances (class, interface, object, etc.), just extension functions.
@@ -12,8 +9,8 @@ Properties
 Wraps primitive value or object into property.
 
 ```kotlin
-val readOnlyNameProperty = readOnlyStringPropertyOf(name)
-val nameProperty = stringPropertyOf(name)
+val readOnlyNameProperty = finalString(name)
+val nameProperty = string(name)
 ```
 
 Property has nullable value, check its nullability and clear.
@@ -36,10 +33,10 @@ Unfortunately, this could only be done by manually importing `getValue` and `set
 import ktfx.beans.value.getValue
 import ktfx.beans.value.setValue
 
-val readOnlyNameProperty = readOnlyStringPropertyOf("Awesome Dude")
+val readOnlyNameProperty = finalString("Awesome Dude")
 val readOnlyName: String by readOnlyNameProperty
 
-val nameProperty = stringPropertyOf("Regular Dude")
+val nameProperty = finalString("Regular Dude")
 var name: String by nameProperty
 ```
 
@@ -79,11 +76,11 @@ Threads and features
 Run code in JavaFX thread, or check whether or not current code is running on JavaFX thread.
 
 ```kotlin
-val result = isFxThread()
+val result = isInFx()
 
 later {
     doSomething()
-    isFxThread() // is always true
+    isInFx() // is always true
 }
 ```
 

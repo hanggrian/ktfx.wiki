@@ -7,19 +7,19 @@ This section explains how it can be simplified using Kotlin extensions.
 Create bindings from custom dependencies and logic.
 
 ```kotlin
-val textsBinding = stringBindingOf(label1.textProperty(), label2.textProperty()) {
+val textsBinding = buildStringBinding(label1.textProperty(), label2.textProperty()) {
     "${label1.text} and ${label2.text}"
 }
 
-val checkedBinding = booleanBindingOf(checkBox1.checkedProperty(), checkBox2.checkedProperty()) {
+val checkedBinding = buildBooleanBinding(checkBox1.checkedProperty(), checkBox2.checkedProperty()) {
     checkBox1.isChecked && checkBox2.isChecked
 }
 
-val totalBinding = intBindingOf(qtyProperty, priceProperty) {
+val totalBinding = buildIntBinding(qtyProperty, priceProperty) {
     qtyProperty.value * priceProperty.value
 }
 
-val personBinding = bindingOf(label.textProperty(), slider.valueProperty()) {
+val personBinding = buildBinding(label.textProperty(), slider.valueProperty()) {
     Person(label.text, )
 }
 
