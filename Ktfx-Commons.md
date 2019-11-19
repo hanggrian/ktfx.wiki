@@ -12,10 +12,10 @@ val sleep = 8.hours
 Duration value may be modified using Kotlin operator functions.
 
 ```
-val addition = 1.minutes + 42.seconds
+val addition = 1.5.minutes + 42.seconds
 val substraction = 300.millis - 25.millis
 val multiplication = 5.minutes * 3.0
-val division = 100.hours / 2.5
+val division = 10.2.hours / 2.5
 val negation = -23.millis
 ```
 

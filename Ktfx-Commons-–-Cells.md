@@ -12,7 +12,7 @@ Rows
 ----
 Rows appear in `ComboBox`, `TableView` and `TreeTableView`. Unlike cells, JavaFX provides no built-in row factories, but can be defined manually.
 
-```
+```kotlin
 tableView.rowFactory {
     onEditCommit {
         ...

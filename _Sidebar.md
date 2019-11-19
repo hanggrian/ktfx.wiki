@@ -10,9 +10,9 @@
   * Bindings
     * [[Create bindings|Ktfx-Commons-–-Bindings#create-bindings]]
     * [[Chain bindings|Ktfx-Commons-–-Bindings#chain-binding]]
-  * Cells & rows
-    * [[Standard cells|Ktfx-Commons-–-Cells#custom-cell-&-row]]
-    * [[Custom cell & row|Ktfx-Commons-–-Cells#custom-cell-&-row]]
+  * Cells
+    * [[Standard cells|Ktfx-Commons-–-Cells#cells]]
+    * [[Custom cell & row|Ktfx-Commons-–-Cells#rows]]
   * Collections
     * [[Creating observable collections|Ktfx-Commons-–-Collections#creating-observable-collections]]
     * [[List bindings|Ktfx-Commons-–-Collections#list-bindings]]
