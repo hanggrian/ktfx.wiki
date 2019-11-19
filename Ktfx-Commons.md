@@ -1,3 +1,24 @@
+Durations
+---------
+Create a duration quickly by specifying its division, starting from hour to millisecond.
+
+```kotlin
+val blink = 100.millis
+val peek = 2.seconds
+val poo = 5.minutes
+val sleep = 8.hours
+```
+
+Duration value may be modified using Kotlin operator functions.
+
+```
+val addition = 1.minutes + 42.seconds
+val substraction = 300.millis - 25.millis
+val multiplication = 5.minutes * 3.0
+val division = 100.hours / 2.5
+val negation = -23.millis
+```
+
 Observable values
 -----------------
 In JavaFX, properties are writable observable values.
@@ -63,14 +84,24 @@ val primitiveAgain: DoubleProperty = object.asPrimitive()
 
 Threads and features
 --------------------
-Run code in JavaFX thread, or check whether or not current code is running on JavaFX thread.
+This part takes a clue from [StandardKt] but specified to work in JavaFX thread.
 
 ```kotlin
-val result = isInFx()
-
-later {
+runLater {
     doSomething()
     isInFx() // is always true
+}
+
+val field = withLater(TextField()) {
+    focus()
+}
+
+val label = Label().applyLater {
+    animate()
+}
+
+val button = Button().alsoLater {
+    it.click()
 }
 ```
 
@@ -84,7 +115,7 @@ if (ConditionalFeature.INPUT_TOUCH.isSupported()) {
 
 Task and service
 ----------------
-Create JavaFX service using Kotlin DSL. Following Kotlin standard library convention of builder naming (e.g.: `buildString`, `buildIterator`, `buildSequence`).
+Create JavaFX service using Kotlin DSL.
 
 ```kotlin
 val service = buildService {
@@ -109,52 +140,26 @@ Create custom `StringConverter` with Kotlin DSL.
 ```kotlin
 val converter = buildStringConverter<Car> {
     fromString { Car(it) }
-    toString { it.model }
+    toString { it.maker }
 }
 
-data class Car(val model: String)
+data class Car(val maker: String)
 ```
 
-Duration operators
-------------------
-Create a duration quickly by specifying its division, starting from hour to millisecond.
+Once built, convert using Kotlin operators.
 
 ```kotlin
-val blink = 100.millis
-val peek = 2.seconds
-val poo = 5.minutes
-val sleep = 8.hours
-```
+val subaru = Car("Subaru")
+val maker1 = converter(subaru) // equivalent to toString
 
-Duration value may be modified using Kotlin operator functions.
-
-```
-val addition = 1.minutes + 42.seconds
-val substraction = 300.millis - 25.millis
-val multiplication = 5.minutes * 3.0
-val division = 100.hours / 2.5
-val negation = -23.millis
-```
-
-Pair conversion
----------------
-Both JavaFX and Kotlin have `Pair`, which can be confusing at times. Convert it using `toFxPair` and `toKotlinPair`.
-
-```kotlin
-val kotlin: kotlin.Pair<String, String> = "Hello" to "World"
-val fx: javafx.util.Pair<String, String> = kotlin.toFxPair()
-val kotlinAgain: kotlin.Pair<String, String> = fx.toKotlinPair()
-```
-
-JavaFX Pair can also be de-structured.
-
-```kotlin
-val person = "Scott" to 32
-val (name, age) = person
+val maker2 = "Honda"
+val honda = converter[maker2] // equivalent to fromString
 ```
 
 Others
 ------
+
+#### Application
 Launch JavaFX application by providing type and arguments.
 
 ```kotlin
@@ -164,3 +169,17 @@ class App : Application {
     }
 }
 ```
+
+#### Pair conversion & destructuring
+Both JavaFX and Kotlin have `Pair`, which can be confusing at times.
+
+```kotlin
+val kotlin: kotlin.Pair<String, String> = "Hello" to "World"
+val fx: javafx.util.Pair<String, String> = kotlin.toFxPair()
+val kotlinAgain: kotlin.Pair<String, String> = fx.toKotlinPair()
+
+val person = "Scott" to 32
+val (name, age) = person
+```
+
+[StandardKt]: https://github.com/JetBrains/kotlin/blob/master/libraries/stdlib/src/kotlin/util/Standard.kt
