@@ -1,16 +1,13 @@
-The goal of `ktfx-commons` is to make JavaFX development with Kotlin more concise, pleasant, and idiomatic. It is an explicit goal of this artifact to not add any new features to the existing JavaFX APIs.
-
-General rules:
- * No instances (class, interface, object, etc.), just extension functions.
- * Class and package names are equal to those in `javafx` package.
-
-Properties
-----------
-Wraps primitive value or object into property.
+Observable values
+-----------------
+In JavaFX, properties are writable observable values.
 
 ```kotlin
-val readOnlyNameProperty = finalString(name)
-val nameProperty = string(name)
+val nameProperty = stringProperty() // property with nullable value
+val balanceProperty = finalIntProperty(name) // read-only property
+val personProperty = property<Person>(Person("Scott")) // custom property
+
+data class Person(val name: String)
 ```
 
 Property has nullable value, check its nullability and clear.
@@ -22,11 +19,7 @@ fun toggle() = when {
 }
 ```
 
-Observable values
------------------
-Observable values are the base model of JavaFX properties.
-
-#### Observable delegation
+#### Field delegation
 Unfortunately, this could only be done by manually importing `getValue` and `setValue`.
 
 ```kotlin
@@ -40,7 +33,7 @@ val nameProperty = finalString("Regular Dude")
 var name: String by nameProperty
 ```
 
-#### Observable number operators
+#### Number operators
 Much like number operators in binding section,
 there are operators to compose properties.
 
@@ -59,16 +52,13 @@ val equalProperty = label1.textProperty() eq label2.textProperty()
 val notEqualProperty = numberProperty1 neq numberProperty2
 ```
 
-Launching app
--------------
-Launch JavaFX application by providing type and arguments.
+#### Primitive conversion
+All primitive properties already have a function `asObject`, which converts this primitive into object-based properties. In contrast, function `asPrimitive` will revert the value back to primitive.
 
 ```kotlin
-class App : Application {
-    companion object {
-         @JvmStatic fun main(vararg args: String) = launch<App>(*args)
-    }
-}
+val primitive: DoubleProperty = doubleProperty()
+val object: Property<Double> = primitive.asObject()
+val primitiveAgain: DoubleProperty = object.asPrimitive()
 ```
 
 Threads and features
@@ -112,10 +102,65 @@ val service = buildService {
 service.start()
 ```
 
+String converter
+----------------
+Create custom `StringConverter` with Kotlin DSL.
+
+```kotlin
+val converter = buildStringConverter<Car> {
+    fromString { Car(it) }
+    toString { it.model }
+}
+
+data class Car(val model: String)
+```
+
 Duration operators
 ------------------
-`javafx.util.Duration` can be added, substracted, multiplied, and divided using operators.
+Create a duration quickly by specifying its division, starting from hour to millisecond.
+
+```kotlin
+val blink = 100.millis
+val peek = 2.seconds
+val poo = 5.minutes
+val sleep = 8.hours
+```
+
+Duration value may be modified using Kotlin operator functions.
+
+```
+val addition = 1.minutes + 42.seconds
+val substraction = 300.millis - 25.millis
+val multiplication = 5.minutes * 3.0
+val division = 100.hours / 2.5
+val negation = -23.millis
+```
 
 Pair conversion
 ---------------
-Convert `javafx.util.Pair` to `kotlin.Pair` and vice-versa with `toKotlinPair()` and `toFxPair()`.
+Both JavaFX and Kotlin have `Pair`, which can be confusing at times. Convert it using `toFxPair` and `toKotlinPair`.
+
+```kotlin
+val kotlin: kotlin.Pair<String, String> = "Hello" to "World"
+val fx: javafx.util.Pair<String, String> = kotlin.toFxPair()
+val kotlinAgain: kotlin.Pair<String, String> = fx.toKotlinPair()
+```
+
+JavaFX Pair can also be de-structured.
+
+```kotlin
+val person = "Scott" to 32
+val (name, age) = person
+```
+
+Others
+------
+Launch JavaFX application by providing type and arguments.
+
+```kotlin
+class App : Application {
+    companion object {
+         @JvmStatic fun main(vararg args: String) = launch<App>(*args)
+    }
+}
+```

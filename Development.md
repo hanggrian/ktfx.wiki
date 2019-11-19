@@ -20,7 +20,7 @@ Perhaps the most radical rules involving all artifacts that are not Commons (`kt
 
 Testing
 -------
-Not to be confused with `ktfx-test`, module `testing` only covers Ktfx test scope.
+Like ruleset, `testing` module only covers Ktfx test scope.
 
 #### JavaFX testing
 There are basically 3 types of JavaFX tests:

@@ -1,8 +1,6 @@
-Following Kotlin standard library convention of collections naming (e.g.: `listOf`, `mutableListOf`, `setOf`, `mapOf`).
-
 Creating observable collections
 -------------------------------
-Create mutable or immutable observable collections.
+Following Kotlin standard library convention of collections naming (e.g.: `listOf`, `mutableListOf`, `setOf`, `mapOf`). Create mutable or immutable observable collections.
 
 ```kotlin
 val empty = emptyObservableList()

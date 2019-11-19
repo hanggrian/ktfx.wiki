@@ -1,9 +1,5 @@
-Bindings
---------
-JavaFX bindings are a powerful feature that suffers from code efficiency in Java.
-This section explains how it can be simplified using Kotlin extensions.
-
-#### Custom bindings
+Custom bindings
+---------------
 Create bindings from custom dependencies and logic.
 
 ```kotlin
@@ -26,7 +22,8 @@ val personBinding = buildBinding(label.textProperty(), slider.valueProperty()) {
 class Person(name: String, age: Int)
 ```
 
-#### Number binding operators
+Number binding operators
+------------------------
 Number bindings can be chained with other values using operators.
 Available operators are: `+`, `-`, `*`, and `/`.
 
@@ -35,7 +32,8 @@ val remainingBinding = totalBinding - debtProperty
 val singleDependencyremainingBinding = totalBinding - debtProperty // the other param can be non-property value
 ```
 
-#### Conditional bindings
+Conditional bindings
+--------------------
 If-else like logic while creating bindings.
 
 ```kotlin
