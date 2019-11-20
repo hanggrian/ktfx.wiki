@@ -9,7 +9,7 @@
   * [[Others|Ktfx-Commons#others]]
   * Bindings
     * [[Create bindings|Ktfx-Commons-–-Bindings#create-bindings]]
-    * [[Chain bindings|Ktfx-Commons-–-Bindings#chain-binding]]
+    * [[Chain bindings|Ktfx-Commons-–-Bindings#chain-bindings]]
   * Cells
     * [[Standard cells|Ktfx-Commons-–-Cells#cells]]
     * [[Custom cell & row|Ktfx-Commons-–-Cells#rows]]
@@ -34,7 +34,7 @@
     * [[Choosing files and directories|Ktfx-Commons-–-Windows#choosing-files-and-directories]]
     * [[Stage extensions|Ktfx-Commons-–-Windows#stage-extensions]]
 * Layouts
-  * [[Layout managers|Ktfx-Layouts#layout-managers]]
+  * [[Getting started|Ktfx-Layouts#getting-started]]
   * [[Constraints|Ktfx-Layouts#constraints]]
 * [[Listeners|Ktfx-Listeners]]
 * [[Coroutines|Ktfx-Coroutines]]
