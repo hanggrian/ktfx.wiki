@@ -36,13 +36,13 @@ vbox {
 Constraints
 -----------
 
-|            | Anchorable | Alignable | Marginable | Growable |
-|------------|:----------:|:---------:|:----------:|:--------:|
-| AnchorPane |     [x]    |           |            |          |
-| BorderPane |            |    [x]    |     [x]    |          |
-| FlowPane   |            |           |     [x]    |          |
-| GridPane   |            |    [x]    |     [x]    |    [x]   |
-| HBox       |            |           |     [x]    |    [x]   |
-| StackPane  |            |    [x]    |     [x]    |          |
-| TilePane   |            |    [x]    |     [x]    |          |
-| VBox       |            |           |     [x]    |    [x]   |
+|            |     Anchorable     |      Alignable     |     Marginable     |      Growable      |  Grid Row & Column |
+|------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
+| AnchorPane | :heavy_check_mark: |                    |                    |                    |                    |
+| BorderPane |                    | :heavy_check_mark: | :heavy_check_mark: |                    |                    |
+| FlowPane   |                    |                    | :heavy_check_mark: |                    |                    |
+| GridPane   |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| HBox       |                    |                    | :heavy_check_mark: | :heavy_check_mark: |                    |
+| StackPane  |                    | :heavy_check_mark: | :heavy_check_mark: |                    |                    |
+| TilePane   |                    | :heavy_check_mark: | :heavy_check_mark: |                    |                    |
+| VBox       |                    |                    | :heavy_check_mark: | :heavy_check_mark: |                    |
