@@ -35,14 +35,13 @@
     * [[Stage extensions|Ktfx-Commons-–-Windows#stage-extensions]]
 * Layouts
   * [[Getting started|Ktfx-Layouts#getting-started]]
-  * [[Constraints|Ktfx-Layouts#constraints]]
+  * [[Layout constraints|Ktfx-Layouts#layout-constraints]]
 * [[Listeners|Ktfx-Listeners]]
 * [[Coroutines|Ktfx-Coroutines]]
 * ControlsFX extensions
   * [[Commons|ControlsFX-Commons]]
-    * [[Controls|ControlsFX-Commons-–-Controls]]
-    * [[Dialogs|ControlsFX-Commons-–-Dialogs]]
+  * [[Layouts|ControlsFX-Layouts]]
 * JFoenix extensions
   * [[Commons|JFoenix-Commons]]
-    * [[Controls|JFoenix-Commons-–-Controls]]
+  * [[Layouts|JFoenix-Layouts]]
 * [[Development|Development]]
