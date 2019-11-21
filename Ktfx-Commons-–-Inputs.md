@@ -1,5 +1,0 @@
-Keyboard codes
---------------
-
-Mouse clicks
-------------

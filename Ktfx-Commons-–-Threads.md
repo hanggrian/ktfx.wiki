@@ -57,8 +57,8 @@ hyperlink.letLater {
 }
 ```
 
-Checking threads and features
------------------------------
+Checking thread & features
+--------------------------
 Simply run `ktfx.isFxThread()` to determines whether or not the calling thread is the JavaFX application thread.
 
 ```kotlin
