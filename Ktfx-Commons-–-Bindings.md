@@ -1,7 +1,7 @@
 Create bindings
 ---------------
 
-#### Custom
+### Custom
 Create binding specifying its dependencies and logic.
 
 ```kotlin
@@ -24,7 +24,7 @@ val personBinding = bindingOf<Person>(label.textProperty(), slider.valueProperty
 class Person(name: String, age: Int)
 ```
 
-#### Conditional
+### Conditional
 If-else like logic while creating bindings.
 
 ```kotlin
@@ -36,7 +36,7 @@ val imageBinding = given(checkBox.selectedProperty())
 Chain bindings
 --------------
 
-#### Boolean binding
+### Boolean binding
 Use `and`, `or`, `eq` and `neq` as a replacement to `&&`, `||`, `==` and `!=`.
 
 ```kotlin
@@ -44,7 +44,7 @@ loginButton.disableProperty().bind(emailField.textProperty().isEmpty or
     passwordField.textProperty().isEmpty)
 ```
 
-#### Number binding
+### Number binding
 Number bindings can be chained with other values using Kotlin operators (`+`, `*`, `>`, etc.).
 
 ```kotlin
@@ -52,7 +52,7 @@ val remainingBinding = totalBinding - debtProperty
 val singleDependencyRemainingBinding = totalBinding - debtProperty // the other param can be non-property value
 ```
 
-#### String binding
+### String binding
 Additional `eqIg` and `neqIg` (ignore case).
 
 ```kotlin

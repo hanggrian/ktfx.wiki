@@ -40,7 +40,7 @@ fun toggle() = when {
 }
 ```
 
-#### Field delegation
+### Field delegation
 Unfortunately, this could only be done by manually importing `getValue` and `setValue`.
 
 ```kotlin
@@ -54,7 +54,7 @@ val nameProperty = finalString("Regular Dude")
 var name: String by nameProperty
 ```
 
-#### Number operators
+### Number operators
 Much like number operators in binding section,
 there are operators to compose properties.
 
@@ -62,7 +62,7 @@ there are operators to compose properties.
 val totalProperty = qtyProperty * priceProperty
 ```
 
-#### Observable infix functions
+### Observable infix functions
 In addition to number operators, infix functions are available for boolean properties and general comparison.
 
 ```kotlin
@@ -73,7 +73,7 @@ val equalProperty = label1.textProperty() eq label2.textProperty()
 val notEqualProperty = numberProperty1 neq numberProperty2
 ```
 
-#### Primitive conversion
+### Primitive conversion
 All primitive properties already have a function `asObject`, which converts this primitive into object-based properties. In contrast, function `asPrimitive` will revert the value back to primitive.
 
 ```kotlin
@@ -159,7 +159,7 @@ val honda = converter[maker2] // equivalent to fromString
 Others
 ------
 
-#### Application
+### Application
 Launch JavaFX application by providing type and arguments.
 
 ```kotlin
@@ -170,7 +170,7 @@ class App : Application {
 }
 ```
 
-#### Pair conversion & destructuring
+### Pair conversion & destructuring
 Both JavaFX and Kotlin have `Pair`, which can be confusing at times.
 
 ```kotlin

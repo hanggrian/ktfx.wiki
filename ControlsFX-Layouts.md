@@ -1,4 +1,4 @@
-#### MasterDetailPane
+### MasterDetailPane
 A master / detail pane is used to display two nodes with a strong relationship to each other. Paired with Ktfx Layouts, invoking the dsl first will set its master pane, followed by detail pane.
 
 ```kotlin

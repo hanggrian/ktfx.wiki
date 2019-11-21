@@ -7,7 +7,7 @@ repositories {
 }
 ```
 
-#### Main artifacts
+### Main artifacts
 To download all of the main artifacts (Commons, Layouts, Listeners and Coroutines), use:
 
 ```gradle
@@ -27,7 +27,7 @@ dependencies {
 }
 ```
 
-#### Third-party artifacts
+### Third-party artifacts
 There are also a number of third-party extensions, using the same format as the main artifacts:
 
 ```gradle

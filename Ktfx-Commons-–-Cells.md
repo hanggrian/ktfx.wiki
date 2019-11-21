@@ -2,7 +2,7 @@ Cells
 -----
 Cells appear in `ListView`, `TreeView`, `TableColumn`, and `TreeTableColumn`.
 
-#### Text field cell
+### Text field cell
 
 ```kotlin
 listView.textFieldProperty()

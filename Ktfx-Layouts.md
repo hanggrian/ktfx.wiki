@@ -1,7 +1,7 @@
 Getting started
 ---------------
 
-#### Why Ktfx Layouts
+### Why Ktfx Layouts
 Ktfx Layouts provides support to write JavaFX layouts (Node, MenuItem, PathElement, etc.) with Kotlin DSL. The aim here is to avoid the long code that are usually associated with FXML which is the standard way to produce JavaFX layouts.
 
 While you can create UI programmatically, it's hardly done because it's somewhat ugly and hard to maintain. Here's a plain Kotlin version (one in Java is even longer):
@@ -29,7 +29,7 @@ vbox {
 }
 ```
 
-#### Supporting custom controls
+### Supporting custom controls
 Layouts addition is not limited to JavaFX-provided controls. To add custom controls, simply call `addNode` (or `addMenuItem`, `addElement`, etc.) within the parent dsl.
 
 ```kotlin
@@ -75,7 +75,7 @@ anchorPane {
 }
 ```
 
-#### Anchor
+### Anchor
 Only seen in `AnchorPane`.
 It allows the edges of child nodes to be anchored to an offset from the anchor pane's edges.
 
@@ -85,7 +85,7 @@ anchorPane {
 }
 ```
 
-#### Align
+### Align
 Seen in `BorderPane`, `GridPane`, `StackPane` and `TilePane`.
 It allows the position of child nodes to be aligned within the area.
 
@@ -95,7 +95,7 @@ stackPane {
 }
 ```
 
-#### Margin
+### Margin
 Seen in `BorderPane`, `FlowPane`, `GridPane`, `HBox`, `StackPane`, `TilePane` and `VBox`.
 It sets distance between child nodes.
 
@@ -106,7 +106,7 @@ hbox {
 }
 ```
 
-#### Grow
+### Grow
 Seen in `GridPane`, `HBox`, and `VBox`.
 It determines whether child nodes should take over the remaining area of this layout.
 
@@ -117,7 +117,7 @@ vbox {
 }
 ```
 
-#### Grid
+### Grid
 Only seen in `GridPane`.
 It specifies child nodes position in row & column.
 

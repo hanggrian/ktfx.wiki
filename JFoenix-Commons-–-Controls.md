@@ -1,7 +1,7 @@
 JFoenix extensions
 ------------------
 
-#### Extending coroutines
+### Extending coroutines
 
 ```kotlin
 jfxButton.onAction {
@@ -9,7 +9,7 @@ jfxButton.onAction {
 }
 ```
 
-#### Extending layouts
+### Extending layouts
 
 ```kotlin
 buttonBar {
@@ -17,7 +17,7 @@ buttonBar {
 }
 ```
 
-#### Extending listeners
+### Extending listeners
 
 ```kotlin
 
