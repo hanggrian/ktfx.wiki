@@ -33,11 +33,13 @@ itemTable.columns {
         setCellValueFactory { finalProperty(it.value.expiryDate) }
     }
     "Item" {
-        "Product name" {
-            setCellValueFactory { finalStringProperty(it.value.productName) }
-        }
-        "Serial number" {
-            setCellValueFactory { finalStringProperty(it.value.serialNo) }
+        columns {
+            "Product name" {
+                setCellValueFactory { finalStringProperty(it.value.productName) }
+            }
+            "Serial number" {
+                setCellValueFactory { finalStringProperty(it.value.serialNo) }
+            }    
         }
     }
 }
