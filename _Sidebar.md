@@ -2,7 +2,7 @@
 * [[Download]]
 * Commons
   * [[JavaFX threads|Ktfx-Commons-–-Threads]]
-  * [[Observable values|Ktfx-Commons-–-Observable]]
+  * [[Observable values|Ktfx-Commons-–-Values]]
   * [[Observable collections|Ktfx-Commons-–-Collections]]
   * [[Bindings|Ktfx-Commons-–-Bindings]]
   * [[Alerts & dialogs|Ktfx-Commons-–-Dialogs]]

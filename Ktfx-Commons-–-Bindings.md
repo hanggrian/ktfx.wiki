@@ -1,8 +1,8 @@
-Create bindings
----------------
+Creating bindings
+-----------------
 
-### Custom
-Create binding specifying its dependencies and logic.
+### Multiple dependencies
+Use `bindingOf` to create a binding with multiple dependencies. If the binding value is primitive, use their primitive counterpart instead (`intBindingOf`, `booleanBindingOf`, etc.).
 
 ```kotlin
 val textsBinding = stringBindingOf(label1.textProperty(), label2.textProperty()) {
@@ -24,7 +24,18 @@ val personBinding = bindingOf<Person>(label.textProperty(), slider.valueProperty
 class Person(name: String, age: Int)
 ```
 
-### Conditional
+### Single dependency
+Creating a binding with single dependency is even easier.
+
+```kotlin
+val emptyBinding = label.textProperty().toBoolean { it.isNullOrEmpty() }
+
+val personBinding = nameField.textProperty().to<Person> { Person(it) }
+
+class Person(name: String)
+```
+
+### Conditional binding
 If-else like logic while creating bindings.
 
 ```kotlin

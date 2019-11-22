@@ -1,25 +1,32 @@
 Creating observable collections
 -------------------------------
-Following Kotlin standard library convention of collections naming (e.g.: `listOf`, `mutableListOf`, `setOf`, `mapOf`). Create mutable or immutable observable collections.
+Following [Kotlin Collections Overview], create observable collections with similar API.
+
+### ObservableIntArray & ObservableFloatArray
+
+### ObservableList
 
 ```kotlin
-val empty = emptyObservableList()
-
-val singleton = observableListOf(1)
-
+val emptyList = emptyObservableList()
+val singletonList = observableListOf(1)
 val list = observableListOf(1, 2, 3)
+val mutableList = mutableObservableListOf()
 
-val mutableSet = mutableObservableSetOf("Hello", "world")
-
-val map = observableMapOf(1 to "Hello", 2 to "world")
+val listFromArray = arrayOf(1, 2, 3).toObservableList()
 ```
 
-Existing collections can also be converted.
+### ObservableSet
 
 ```kotlin
-val list = listOf(1, 2, 3).toObservableList()
+val mutableSet = mutableObservableSetOf("Hello", "world")
 
-val mutableList = setOf("Hello", "world").toMutableObservableList()
+val setFromSequence = sequenceOf("Hello", "world").toMutableObservableSet()
+```
+
+### ObservableMap
+
+```kotlin
+val map = observableMapOf(1 to "Hello", 2 to "world")
 ```
 
 List bindings
@@ -28,6 +35,7 @@ Observable list has some extra binding composers.
 
 ```kotlin
 val sizeBinding = observableList.size()
-
 val emptyBinding = observableList.emptyBinding()
 ```
+
+[Kotlin Collections Overview]: https://kotlinlang.org/docs/reference/collections-overview.html
