@@ -2,21 +2,21 @@ Modules listed here are not included in any ktfx artifacts. They are internal to
 
 Ruleset
 -------
-This project uses [ktlint] to enforce high-quality code. Below are the rules being implemented in corresponding artifacts.
+[ktlint] is here to enforce high-quality code. Below are the custom ruleset being implemented in corresponding artifacts, along with [standard rules][ktlint-standard-ruleset]:
 
-### Standard ruleset
-Along with custom rules, [standard rules][ktlint-standard-ruleset] are also applied.
-
-### All ruleset
+### Basic
 This ruleset concerns all Ktfx artifacts.
- * Expression function must have return type.
- * Cannot import internal static field/function.
- * Cannot use Kotlin non-null operator `!!`, use `checkNotNull` with appropriate message instead.
+ * Expression function and property must have return type.
+ * Mutable property with no getter should static import all members and declaration.
+ * Cannot use non-null operator `!!`, use `checkNotNull` with appropriate message instead.
 
-### Single package ruleset
+### Layouts
+Used in all artifacts with dynamic-layout support.
+ * Top-level classes must remain open.
+
+### Non-commons
 Perhaps the most radical rules involving all artifacts that are not Commons (`ktfx-commons`, `ktfx-controlsfx-commons`, etc.).
  * Classes and extension functions may only be deployed to single pre-defined package.
- * Public classes must remain `open`, unless its name contains `Builder` (usually Kotlin DSL support class) or `Constraints` (only relevant in `ktfx-layouts`).
 
 Testing
 -------
