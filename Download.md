@@ -1,9 +1,17 @@
+### Old method (deprecated since JCenter was shutdown):
 All artifacts are hosted in [Bintray], it is also linked to [JCenter].
 
 ```gradle
 repositories {
     jcenter() // add this line
     maven { url `https://bintray.com/hendraanggrian/ktfx` } // or this one
+}
+```
+### New method:
+
+```gradle
+repositories {
+    maven { url `https://s01.oss.sonatype.org/content/repositories/snapshots/` } // add this line
 }
 ```
 
