@@ -7,7 +7,8 @@ repositories {
     maven { url `https://bintray.com/hendraanggrian/ktfx` } // or this one
 }
 ```
-### New method:
+### New method: 
+Refer to this [issue](https://github.com/hendraanggrian/ktfx/issues/14) for more infos.
 
 ```gradle
 repositories {
